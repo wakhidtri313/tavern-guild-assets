@@ -4,7 +4,7 @@ Runtime files loaded by the **Tavern Guild** stream widget (AkhiStreamStudio).
 The widget fetches these files through jsDelivr at a pinned version, for example:
 
 ```
-https://cdn.jsdelivr.net/gh/wakhidtri313/tavern-guild-assets@v1.0.0/chars/a1_knight.glb
+https://cdn.jsdelivr.net/gh/wakhidtri313/tavern-guild-assets@v1.1.0/chars/a1_knight.glb
 ```
 
 | File | Character | Clips |
@@ -14,7 +14,8 @@ https://cdn.jsdelivr.net/gh/wakhidtri313/tavern-guild-assets@v1.0.0/chars/a1_kni
 | `chars/a3_ranger.glb` | Ranger | same 5 clips |
 | `chars/a4_bard.glb` | Bard | same 5 clips |
 | `chars/a5_rogue.glb` | Rogue | same 5 clips |
-| `chars/a6_keeper.glb` | Tavern keeper | happy idle, idle |
+| `chars/a6_keeper.glb` | Tavern keeper (male) | happy idle, idle |
+| `chars/a7_keeper_f.glb` | Tavern keeper (female, added in v1.1.0) | walk, happy idle, idle |
 
 Format: glTF binary with `EXT_meshopt_compression`, `KHR_mesh_quantization` and `EXT_texture_webp`; skinned, 4 bone influences per vertex.
 
