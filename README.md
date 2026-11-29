@@ -1,6 +1,6 @@
 # Tavern Guild assets
 
-Runtime files loaded by the **Tavern Guild** stream widget (AkhiStreamStudio).
+Runtime files loaded by AkhiStreamStudio stream widgets: **Tavern Guild** (`chars/`) and, from v1.2.0, **Christmas Market Starting Soon** (`christmas/`).
 The widget fetches these files through jsDelivr at a pinned version, for example:
 
 ```
@@ -17,12 +17,24 @@ https://cdn.jsdelivr.net/gh/wakhidtri313/tavern-guild-assets@v1.1.0/chars/a1_kni
 | `chars/a6_keeper.glb` | Tavern keeper (male) | happy idle, idle |
 | `chars/a7_keeper_f.glb` | Tavern keeper (female, added in v1.1.0) | walk, happy idle, idle |
 
-Format: glTF binary with `EXT_meshopt_compression`, `KHR_mesh_quantization` and `EXT_texture_webp`; skinned, 4 bone influences per vertex.
+## Christmas Market Starting Soon (`christmas/`, added in v1.2.0)
+
+```
+https://cdn.jsdelivr.net/gh/wakhidtri313/tavern-guild-assets@v1.2.0/christmas/x1_elf.glb
+```
+
+| File | Character | Clips |
+|---|---|---|
+| `christmas/x1_elf.glb` | Elf | idle, walk, happy idle, wrist tap, pointing, gesture idle, maraschino dance, hip hop dance, joyful jump, salute |
+| `christmas/x2_dwarf.glb` | Dwarf | same 10 clips |
+| `christmas/x3_santa.glb` | Santa | same 10 clips |
+
+Format (all files): glTF binary with `EXT_meshopt_compression`, `KHR_mesh_quantization` and `EXT_texture_webp`; skinned, 4 bone influences per vertex.
 
 Files in a released version tag never change. New or fixed files ship under a new tag.
 
 ## Terms
 
 Copyright (c) 2026 AkhiStreamStudio. All rights reserved.
-These files are provided only for use by the Tavern Guild widget. Do not redistribute, resell or reuse them in other products.
+These files are provided only for use by the AkhiStreamStudio widgets named above. Do not redistribute, resell or reuse them in other products.
 The 3D models were created with AI-assisted tools.
