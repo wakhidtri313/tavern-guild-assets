@@ -1,6 +1,6 @@
 # Tavern Guild assets
 
-Runtime files loaded by AkhiStreamStudio stream widgets: **Tavern Guild** (`chars/`) and **Christmas Market Starting Soon** (`christmas/`).
+Runtime files loaded by AkhiStreamStudio stream widgets: **Tavern Guild** (`chars/`), **Christmas Market Starting Soon** (`christmas/`) and **Fishing Pier Starting Soon** (`fishing-pier/`).
 The widget fetches these files through jsDelivr at a pinned version, for example:
 
 ```
@@ -30,6 +30,21 @@ https://cdn.jsdelivr.net/gh/wakhidtri313/tavern-guild-assets@<commit>/christmas/
 | `christmas/x1_elf.glb` | Elf | idle, walk, happy idle, wrist tap, pointing, gesture idle, maraschino dance, hip hop dance, joyful jump, salute |
 | `christmas/x2_dwarf.glb` | Dwarf | same 10 clips |
 | `christmas/x3_santa.glb` | Santa | same 10 clips |
+
+## Fishing Pier Starting Soon (`fishing-pier/`)
+
+The widget pins the commit that added this folder:
+
+```
+https://cdn.jsdelivr.net/gh/wakhidtri313/tavern-guild-assets@<commit>/fishing-pier/k1_kakek.glb
+```
+
+| File | Character | Clips |
+|---|---|---|
+| `fishing-pier/k1_kakek.glb` | Grandpa angler (straw hat) | idle, walk, fishing cast, sitting, sitting (foot swing), happy idle, wrist tap, fan wave, joyful jump, pointing |
+| `fishing-pier/k2b_yukata.glb` | Yukata girl | same 10 clips |
+| `fishing-pier/k3_happi.glb` | Happi coat kid | same 10 clips |
+| `fishing-pier/k4_angler.glb` | Angler girl (bucket hat) | same 10 clips |
 
 Format (all files): glTF binary with `EXT_meshopt_compression`, `KHR_mesh_quantization` and `EXT_texture_webp`; skinned, 4 bone influences per vertex.
 
