@@ -1,6 +1,6 @@
 # Tavern Guild assets
 
-Runtime files loaded by AkhiStreamStudio stream widgets: **Tavern Guild** (`chars/`), **Christmas Market Starting Soon** (`christmas/`) and **Fishing Pier Starting Soon** (`fishing-pier/`).
+Runtime files loaded by AkhiStreamStudio stream widgets: **Tavern Guild** (`chars/`), **Christmas Market Starting Soon** (`christmas/`), **Fishing Pier Starting Soon** (`fishing-pier/`) and **Rocket Launch Pad 3D Starting Soon** (`rocket-launch-pad/`).
 The widget fetches these files through jsDelivr at a pinned version, for example:
 
 ```
@@ -45,6 +45,24 @@ https://cdn.jsdelivr.net/gh/wakhidtri313/tavern-guild-assets@<commit>/fishing-pi
 | `fishing-pier/k2b_yukata.glb` | Yukata girl | same 10 clips |
 | `fishing-pier/k3_happi.glb` | Happi coat kid | same 10 clips |
 | `fishing-pier/k4_angler.glb` | Angler girl (bucket hat) | same 10 clips |
+
+## Rocket Launch Pad 3D Starting Soon (`rocket-launch-pad/`)
+
+The widget pins the commit that added this folder:
+
+```
+https://cdn.jsdelivr.net/gh/wakhidtri313/tavern-guild-assets@<commit>/rocket-launch-pad/c1_astronot.glb
+```
+
+| File | Character | Clips |
+|---|---|---|
+| `rocket-launch-pad/c1_astronot.glb` | Astronaut | idle, walk, look around, clap, jump, wave goodbye, warm up |
+| `rocket-launch-pad/c2_teknisi.glb` | Technician | idle, walk, look around, clap, jump, wave goodbye, fold arms |
+| `rocket-launch-pad/c3_operator.glb` | Operator | idle, walk, look around, clap, jump, wave goodbye, phone call |
+| `rocket-launch-pad/k1_kakek.glb` | Grandpa (straw hat) | idle, walk, happy idle, wrist tap, fan wave, joyful jump, pointing |
+| `rocket-launch-pad/k2b_yukata.glb` | Yukata girl | same 7 clips |
+| `rocket-launch-pad/k3_happi.glb` | Happi coat kid | same 7 clips |
+| `rocket-launch-pad/k4_angler.glb` | Girl with bucket hat | same 7 clips |
 
 Format (all files): glTF binary with `EXT_meshopt_compression`, `KHR_mesh_quantization` and `EXT_texture_webp`; skinned, 4 bone influences per vertex.
 
