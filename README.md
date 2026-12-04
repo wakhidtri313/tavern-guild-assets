@@ -1,6 +1,6 @@
 # Tavern Guild assets
 
-Runtime files loaded by AkhiStreamStudio stream widgets: **Tavern Guild** (`chars/`), **Christmas Market Starting Soon** (`christmas/`), **Fishing Pier Starting Soon** (`fishing-pier/`) and **Rocket Launch Pad 3D Starting Soon** (`rocket-launch-pad/`).
+Runtime files loaded by AkhiStreamStudio stream widgets: **Tavern Guild** (`chars/`), **Christmas Market Starting Soon** (`christmas/`), **Fishing Pier Starting Soon** (`fishing-pier/`), **Rocket Launch Pad 3D Starting Soon** (`rocket-launch-pad/`) and **Book Café 3D Starting Soon** (`book-cafe/`).
 The widget fetches these files through jsDelivr at a pinned version, for example:
 
 ```
@@ -63,6 +63,22 @@ https://cdn.jsdelivr.net/gh/wakhidtri313/tavern-guild-assets@<commit>/rocket-lau
 | `rocket-launch-pad/k2b_yukata.glb` | Yukata girl | same 7 clips |
 | `rocket-launch-pad/k3_happi.glb` | Happi coat kid | same 7 clips |
 | `rocket-launch-pad/k4_angler.glb` | Girl with bucket hat | same 7 clips |
+
+## Book Café 3D Starting Soon (`book-cafe/`)
+
+The widget pins the commit that added this folder:
+
+```
+https://cdn.jsdelivr.net/gh/wakhidtri313/tavern-guild-assets@<commit>/book-cafe/d1_pelajar.glb
+```
+
+| File | Character | Clips |
+|---|---|---|
+| `book-cafe/d1_pelajar.glb` | Student | idle, walk, look around, clap, wave, sit down, sip, read, phone |
+| `book-cafe/d2_freelancer.glb` | Freelancer | same 9 clips |
+| `book-cafe/d3_penulis.glb` | Writer | same 9 clips |
+| `book-cafe/d4_seniman.glb` | Artist | same 9 clips |
+| `book-cafe/b2_barista.glb` | Barista (the streamer) | idle, walk, look around, clap, wave, barista work |
 
 Format (all files): glTF binary with `EXT_meshopt_compression`, `KHR_mesh_quantization` and `EXT_texture_webp`; skinned, 4 bone influences per vertex.
 
