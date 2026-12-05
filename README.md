@@ -1,6 +1,6 @@
 # Tavern Guild assets
 
-Runtime files loaded by AkhiStreamStudio stream widgets: **Tavern Guild** (`chars/`), **Christmas Market Starting Soon** (`christmas/`), **Fishing Pier Starting Soon** (`fishing-pier/`), **Rocket Launch Pad 3D Starting Soon** (`rocket-launch-pad/`) and **Book Café 3D Starting Soon** (`book-cafe/`).
+Runtime files loaded by AkhiStreamStudio stream widgets: **Tavern Guild** (`chars/`), **Christmas Market Starting Soon** (`christmas/`), **Fishing Pier Starting Soon** (`fishing-pier/`), **Rocket Launch Pad 3D Starting Soon** (`rocket-launch-pad/`), **Book Café 3D Starting Soon** (`book-cafe/`) and **Valentine Rose Garden 3D Starting Soon** (`valentine-rose-garden/`).
 The widget fetches these files through jsDelivr at a pinned version, for example:
 
 ```
@@ -80,7 +80,25 @@ https://cdn.jsdelivr.net/gh/wakhidtri313/tavern-guild-assets@<commit>/book-cafe/
 | `book-cafe/d4_seniman.glb` | Artist | same 9 clips |
 | `book-cafe/b2_barista.glb` | Barista (the streamer) | idle, walk, look around, clap, wave, barista work |
 
-Format (all files): glTF binary with `EXT_meshopt_compression`, `KHR_mesh_quantization` and `EXT_texture_webp`; skinned, 4 bone influences per vertex.
+## Valentine Rose Garden 3D Starting Soon (`valentine-rose-garden/`)
+
+The widget pins the commit that added this folder:
+
+```
+https://cdn.jsdelivr.net/gh/wakhidtri313/tavern-guild-assets@<commit>/valentine-rose-garden/q1.glb
+```
+
+| File | Content | Clips |
+|---|---|---|
+| `valentine-rose-garden/q1.glb` | Tuxedo cat | walk, stand, sit, loaf, sleep, stretch, pounce, play |
+| `valentine-rose-garden/q2.glb` | Orange tabby cat | same 8 clips |
+| `valentine-rose-garden/q3.glb` | Calico cat | same 8 clips |
+| `valentine-rose-garden/q4.glb` | Siamese cat | same 8 clips |
+| `valentine-rose-garden/s1.glb` | Blue-grey cat with a rose crown (the streamer, on the swing) | same 8 clips |
+| `valentine-rose-garden/depth_val.webp` | Depth picture of the garden with the Valentine dressing (lossless WebP, R coarse + G fine) | |
+| `valentine-rose-garden/depth_plain.webp` | Depth picture of the garden without the Valentine dressing | |
+
+Format (all GLB files): glTF binary with `EXT_meshopt_compression`, `KHR_mesh_quantization` and `EXT_texture_webp`; skinned, 4 bone influences per vertex.
 
 Files in a released version tag or a pinned commit never change. New or fixed files ship as new files under a new tag or commit.
 
