@@ -1,6 +1,6 @@
 # Tavern Guild assets
 
-Runtime files loaded by AkhiStreamStudio stream widgets: **Tavern Guild** (`chars/`), **Christmas Market Starting Soon** (`christmas/`), **Fishing Pier Starting Soon** (`fishing-pier/`), **Rocket Launch Pad 3D Starting Soon** (`rocket-launch-pad/`), **Book Café 3D Starting Soon** (`book-cafe/`) and **Valentine Rose Garden 3D Starting Soon** (`valentine-rose-garden/`).
+Runtime files loaded by AkhiStreamStudio stream widgets: **Tavern Guild** (`chars/`), **Christmas Market Starting Soon** (`christmas/`), **Fishing Pier Starting Soon** (`fishing-pier/`), **Rocket Launch Pad 3D Starting Soon** (`rocket-launch-pad/`), **Book Café 3D Starting Soon** (`book-cafe/`), **Valentine Rose Garden 3D Starting Soon** (`valentine-rose-garden/`) and **Winter Skating Rink 3D Starting Soon** (`winter-skating-rink/`).
 The widget fetches these files through jsDelivr at a pinned version, for example:
 
 ```
@@ -97,6 +97,23 @@ https://cdn.jsdelivr.net/gh/wakhidtri313/tavern-guild-assets@<commit>/valentine-
 | `valentine-rose-garden/s1.glb` | Blue-grey cat with a rose crown (the streamer, on the swing) | same 8 clips |
 | `valentine-rose-garden/depth_val.webp` | Depth picture of the garden with the Valentine dressing (lossless WebP, R coarse + G fine) | |
 | `valentine-rose-garden/depth_plain.webp` | Depth picture of the garden without the Valentine dressing | |
+
+## Winter Skating Rink 3D Starting Soon (`winter-skating-rink/`)
+
+The widget pins the commit that added this folder:
+
+```
+https://cdn.jsdelivr.net/gh/wakhidtri313/tavern-guild-assets@<commit>/winter-skating-rink/s1.glb
+```
+
+| File | Content | Clips |
+|---|---|---|
+| `winter-skating-rink/s1.glb` | Skater girl with a beanie | skate, fall, spin, walk, sit, wave, clap, jump |
+| `winter-skating-rink/s2.glb` | Kid in a parka | same 8 clips |
+| `winter-skating-rink/s3.glb` | Little skater | same 8 clips |
+| `winter-skating-rink/s4.glb` | Grandpa skater | same 8 clips |
+| `winter-skating-rink/h1b.glb` | The streamer skater | same 8 clips |
+| `winter-skating-rink/depth.webp` | Depth picture of the rink (lossless WebP, R coarse + G fine) | |
 
 Format (all GLB files): glTF binary with `EXT_meshopt_compression`, `KHR_mesh_quantization` and `EXT_texture_webp`; skinned, 4 bone influences per vertex.
 
