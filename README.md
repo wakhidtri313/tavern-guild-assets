@@ -1,6 +1,6 @@
 # Tavern Guild assets
 
-Runtime files loaded by AkhiStreamStudio stream widgets: **Tavern Guild** (`chars/`), **Christmas Market Starting Soon** (`christmas/`), **Fishing Pier Starting Soon** (`fishing-pier/`), **Rocket Launch Pad 3D Starting Soon** (`rocket-launch-pad/`), **Book Café 3D Starting Soon** (`book-cafe/`), **Valentine Rose Garden 3D Starting Soon** (`valentine-rose-garden/`) and **Winter Skating Rink 3D Starting Soon** (`winter-skating-rink/`).
+Runtime files loaded by AkhiStreamStudio stream widgets: **Tavern Guild** (`chars/`), **Christmas Market Starting Soon** (`christmas/`), **Fishing Pier Starting Soon** (`fishing-pier/`), **Rocket Launch Pad 3D Starting Soon** (`rocket-launch-pad/`), **Book Café 3D Starting Soon** (`book-cafe/`), **Valentine Rose Garden 3D Starting Soon** (`valentine-rose-garden/`), **Winter Skating Rink 3D Starting Soon** (`winter-skating-rink/`) and **Forest Campfire 3D Starting Soon** (`forest-campfire/`).
 The widget fetches these files through jsDelivr at a pinned version, for example:
 
 ```
@@ -114,6 +114,25 @@ https://cdn.jsdelivr.net/gh/wakhidtri313/tavern-guild-assets@<commit>/winter-ska
 | `winter-skating-rink/s4.glb` | Grandpa skater | same 8 clips |
 | `winter-skating-rink/h1b.glb` | The streamer skater | same 8 clips |
 | `winter-skating-rink/depth.webp` | Depth picture of the rink (lossless WebP, R coarse + G fine) | |
+
+## Forest Campfire 3D Starting Soon (`forest-campfire/`)
+
+The widget pins the commit that added this folder:
+
+```
+https://cdn.jsdelivr.net/gh/wakhidtri313/tavern-guild-assets@<commit>/forest-campfire/f1.glb
+```
+
+| File | Content | Clips |
+|---|---|---|
+| `forest-campfire/q2f.glb` | Orange cat with a collar | walk, stand, sit, loaf, sleep, stretch, pounce, play |
+| `forest-campfire/f1.glb` | Fox | same 8 clips |
+| `forest-campfire/b1.glb` | Rabbit | same 8 clips |
+| `forest-campfire/r1.glb` | Raccoon | same 8 clips |
+| `forest-campfire/h1.glb` | Cardinal (the streamer, on the birch branch) | stand, idle, look, chirp, flap, fly, glide, takeoff, land |
+| `forest-campfire/depth.webp` | Depth picture of the clearing (lossless WebP, R coarse + G fine) | |
+| `forest-campfire/water.webm` | Pond ripple loop (VP9 WebM, 1240 x 216, no sound) | |
+| `forest-campfire/water_mask.webp` | Mask that cuts the pond loop to the water | |
 
 Format (all GLB files): glTF binary with `EXT_meshopt_compression`, `KHR_mesh_quantization` and `EXT_texture_webp`; skinned, 4 bone influences per vertex.
 
