@@ -1,0 +1,1 @@
+{"product": "cozy-fireside-end-credits", "latest": "1.0.1", "notes": "Fixes a short blink near the start in OBS. The widget now waits for the OBS Custom CSS step."}
