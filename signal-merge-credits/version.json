@@ -1,0 +1,1 @@
+{"product": "signal-merge-credits", "latest": "1.0.1", "notes": "Fix: credits always start from the top, even if the ending scene was hidden for hours."}
